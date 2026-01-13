@@ -19,15 +19,16 @@ export default function Home() {
         className="min-h-screen flex items-center justify-center relative"
       >
         <div className="container mx-auto px-4 text-center">
-          <div className="relative w-48 h-48 mx-auto mb-8">
+          <div className="relative w-48 h-48 mx-auto mb-8 overflow-hidden rounded-full">
             <Image
               src="/avatar.jpg"
               alt="Vipin Nautiyal"
               fill
-              className="rounded-full object-cover border-4 border-primary/20"
+              className="object-cover scale-125 border-4 border-primary/20"
               priority
             />
           </div>
+
           <h1 className="text-4xl md:text-6xl font-bold mb-4">Vipin Nautiyal</h1>
           <h2 className="text-xl md:text-2xl text-muted-foreground mb-8">
             Senior Full Stack & AI Engineer
